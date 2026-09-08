@@ -1,0 +1,43 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop stop-color="#142145" />
+      <stop offset="0.6" stop-color="#0A0E1F" />
+      <stop offset="1" stop-color="#060914" />
+    </radialGradient>
+    <linearGradient id="stem" x1="12" y1="6" x2="12" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B5FFF" />
+      <stop offset="0.6" stop-color="#084BDB" />
+      <stop offset="1" stop-color="#0537A8" />
+    </linearGradient>
+    <linearGradient id="ribbon" x1="8" y1="52" x2="48" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D9C0" />
+      <stop offset="0.45" stop-color="#00B8D9" />
+      <stop offset="0.85" stop-color="#0B5FFF" />
+    </linearGradient>
+    <linearGradient id="leg" x1="26" y1="33" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B5FFF" />
+      <stop offset="0.6" stop-color="#5E43E2" />
+      <stop offset="1" stop-color="#6C5CE7" />
+    </linearGradient>
+    <linearGradient id="head" x1="33" y1="8" x2="42" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B5FFF" />
+      <stop offset="1" stop-color="#00A2FF" />
+    </linearGradient>
+    <linearGradient id="arrow" x1="44" y1="4" x2="58" y2="14" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D9C0" />
+      <stop offset="1" stop-color="#0B5FFF" />
+    </linearGradient>
+  </defs>
+  
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#bg)" stroke="#0B5FFF" stroke-opacity="0.3" stroke-width="1.2" />
+  
+  <g transform="translate(4, 3) scale(0.88)">
+    <rect x="7" y="6" width="12" height="52" rx="6" fill="url(#stem)" />
+    <path d="M24 33.5 C 31 38, 43 47, 54 55.5" stroke="url(#leg)" stroke-width="11" stroke-linecap="round" />
+    <path d="M8 50 C 7 42, 13 35, 23 33.5 C 31.5 32, 38.5 24.5, 45 15.5" stroke="url(#ribbon)" stroke-width="10.5" stroke-linecap="round" />
+    <circle cx="37" cy="13.5" r="5.2" fill="url(#head)" />
+    <path d="M48.5 3 L57.5 12 L43 8.5 Z" fill="url(#arrow)" />
+    <path d="M48.5 3 L50.5 8.5 L43 8.5 Z" fill="#00B8D9" opacity="0.85" />
+  </g>
+</svg>
